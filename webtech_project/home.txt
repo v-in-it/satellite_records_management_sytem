@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> ISRO Satellite System </title>
+   
+    <!-- External CSS (link to an external stylesheet) -->
+    <link rel="stylesheet" href="styles.css">
+   
+    <style>
+        /* Universal selector */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Element as a selector */
+        body {
+            font-family: 'Bookman Old Style';
+            margin: 10px;
+            padding: 5px;
+            background-color: white;
+            color: black;
+        }
+
+        /* ID as a selector */
+        #header {
+            background-color: darkblue;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+
+        /* Class as a selector */
+        .nav-link {
+            color: white;
+            display: inline-block;
+            padding: 15px;
+            text-decoration: none;
+        }
+
+        /* Grouping selector */
+        .nav-link:hover, 
+        footer {
+            background-color: lightblue;
+        }
+
+        nav {
+            background-color: blue;
+            overflow: hidden;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        /* Pseudo-element */
+        section h2::after {
+            content: " (Information)";
+            font-size: 0.8em;
+            color: gray;
+        }
+
+        /* Padding properties */
+        section {
+            padding: 20px;
+        }
+
+        /* Margin properties */
+        section {
+            margin-bottom: 20px;
+        }
+
+        /* Border properties */
+        section h2 {
+            border-bottom: 2px solid black;
+            padding-bottom: 10px;
+        }
+
+        /* Background properties */
+        body {
+            background-color: white;
+            background-image: url('space.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        /* Position property (fixed, relative, absolute, sticky) */
+        footer {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        img {
+            position: relative;
+            left: 20px;
+            max-width: 100%;
+        }
+
+        .inline-style {
+            border: 2px solid black;
+            padding: 15px;
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        /* Contextual selector (descendant combinator) */
+        nav a.nav-link:hover {
+            color: yellow;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 10px;
+        }
+
+        th, td {
+            text-align: center;
+        }
+
+        .table-container {
+            margin-top: 20px;
+        }
+
+        /* Pseudo-class */
+        a:hover {
+            color: red;
+        }
+
+        /* Inheritance example */
+        main {
+            color: black;
+        }
+
+        /* Sticky position */
+        nav {
+            position: sticky;
+            top: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Inline CSS applied to header -->
+    <header id="header" style="background-color: #003366; color: white;">
+        <img src="C:\Users\VINIT\Downloads\isro (1).jpeg" width="125px" length="125px" alt="ISRO Logo">
+        <h1>ISRO Satellite System</h1>
+    </header>
+
+    <nav>
+        <a href="#satellites" class="nav-link">Satellites</a>
+        <a href="#launch-vehicles" class="nav-link">Launch Vehicles</a>
+        <a href="#missions" class="nav-link">Missions</a>
+        <a href="#ground-stations" class="nav-link">Ground Stations</a>
+        <a href="#telemetry-data" class="nav-link">Telemetry Data</a>
+    </nav>
+
+    <main>
+        <!-- Section with images and captions -->
+        <section id="images">
+            <h2>Satellite Images</h2>
+            <figure>
+                <img src="C:\Users\VINIT\Downloads\orbit.jpg" alt="Satellite Image 1" width="250px">
+                <figcaption>Satellite 1 orbiting Earth</figcaption>
+            </figure>
+            <figure>
+                <img src="C:\Users\VINIT\Downloads\space.jpg" alt="Satellite Image 2" width="250px">
+                <figcaption>Satellite 2 in space</figcaption>
+            </figure>
+        </section>
+
+        <!-- Absolute and relative links -->
+        <section id="links">
+            <h2>Links</h2>
+            <p>Visit <a href="https://www.isro.gov.in" target="_blank">ISRO Official Website</a> for more information (absolute link).</p>
+            <p>Go to the <a href="#missions">Missions</a> section (relative link).</p>
+            <p><a href="https://www.isro.gov.in" target="_blank"><img src="C:\Users\VINIT\Downloads\logo.jpg" width="225px" alt="ISRO Logo"></a><br> (Image as a link)</p>
+        </section>
+
+        <!-- Table with merged rows, columns -->
+        <section id="table">
+            <h2>ISRO Satellites and Missions</h2>
+            <div class="table-container">
+                <table>
+                    <tr>
+                        <th rowspan="2">Satellite Name</th>
+                        <th colspan="2">Launch Details</th>
+                    </tr>
+                    <tr>
+                        <th>Launch Date</th>
+                        <th>Launch Vehicle</th>
+                    </tr>
+                    <tr>
+                        <td>Chandrayaan-3</td>
+                        <td>14 July 2023</td>
+                        <td>GSLV Mk III</td>
+                    </tr>
+                    <tr>
+                        <td>Mangalyaan</td>
+                        <td>05 November 2013</td>
+                        <td>PSLV C25</td>
+                    </tr>
+                    <!-- Example of merged rows -->
+                    <tr>
+                        <td rowspan="2">INSAT-3DS</td>
+                        <td>Launch 1</td>
+                        <td>PSLV-C55</td>
+                    </tr>
+                    <tr>
+                        <td>Launch 2</td>
+                        <td>PSLV-C56</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <!-- Unordered list -->
+        <section id="unordered-list">
+            <h2>Unordered List</h2>
+            <ul>
+                <li>Satellite Communication</li>
+                <li>Remote Sensing</li>
+                <li>Weather Monitoring</li>
+                <li>Navigation Systems</li>
+            </ul>
+        </section>
+
+        <!-- Ordered list -->
+        <section id="ordered-list">
+            <h2>Ordered List</h2>
+            <ol>
+                <li>Mission Planning</li>
+                <li>Rocket Assembly</li>
+                <li>Satellite Deployment</li>
+                <li>Data Analysis</li>
+            </ol>
+        </section>
+
+        <!-- Description list -->
+        <section id="description-list">
+            <h2>Description List</h2>
+            <dl>
+                <dt>PSLV</dt>
+                <dd>Polar Satellite Launch Vehicle</dd>
+                <dt>GSLV</dt>
+                <dd>Geosynchronous Satellite Launch Vehicle</dd>
+                <dt>SSLV</dt>
+                <dd>Small Satellite Launch Vehicle</dd>
+            </dl>
+        </section>
+
+        <!-- Div element with style properties -->
+        <div class="inline-style">
+            ISRO - Pioneers in Space Exploration
+        </div>
+    </main>
+
+    <footer>
+        <p>2024 ISRO Satellite System. All rights reserved.</p>
+    </footer>
+</body>
+</html>

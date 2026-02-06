@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Create Account</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* Universal selector */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Inherited property for font */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5; /* Light background */
+            padding: 20px;
+        }
+
+        /* ID selector */
+        #form-container {
+            width: 60%;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border: 1px solid #ddd;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Background properties */
+            border-radius: 10px;
+        }
+
+        /* Element selector */
+        header {
+            background-color: #4CAF50; /* Background color */
+            color: white;
+            text-align: center;
+            padding: 10px; /* Padding property */
+            font-size: 24px;
+            position: sticky; /* Sticky position */
+            top: 0;
+        }
+
+        /* Grouping selector */
+        input[type="button"], input[type="reset"] {
+            width: 48%;
+            padding: 10px; /* Padding property */
+            border: none;
+            border-radius: 4px; /* Border properties */
+            margin-top: 15px; /* Margin property */
+        }
+
+        /* Class selector */
+        .btn-primary {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        .btn-reset {
+            background-color: #f44336;
+            color: white;
+        }
+
+        /* Grouping with contextual selectors */
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="date"],
+        input[type="datetime-local"],
+        input[type="time"],
+        input[type="number"],
+        input[type="search"],
+        input[type="url"],
+        input[type="color"],
+        input[type="file"],
+        input[type="range"] {
+            width: 100%;
+            padding: 8px; /* Padding */
+            margin: 5px 0; /* Margin */
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        /* Pseudo-class for hovering buttons */
+        input[type="button"]:hover, input[type="reset"]:hover {
+            opacity: 0.8;
+            cursor: pointer;
+        }
+
+        /* Pseudo-element for adding text */
+        h3::after {
+            content: " - Please fill all fields";
+            font-size: 0.8em;
+            color: gray;
+        }
+
+        /* Link styling (pseudo-class) */
+        a {
+            color: #4CAF50;
+            text-decoration: none;
+            margin-top: 10px;
+            display: block;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>CREATE ACCOUNT</header>
+
+    <fieldset id="form-container">
+        <form>
+            <h3>Sign Up Form</h3>
+
+            <label>Role</label>
+            <input type="radio" required name="role" value="Scientist">Scientist
+            <input type="radio" required name="role" value="Engineer">Engineer<br><br>
+
+            <label>First Name</label>
+            <input type="text" name="firstname" placeholder="First Name" required>
+
+            <label>Last Name</label>
+            <input type="text" name="lastname" placeholder="Last Name" required>
+
+            <label>Username</label>
+            <input type="text" name="username" placeholder="Enter Username" required>
+
+            <label>Email id</label>
+            <input type="email" name="email" placeholder="Email id" required>
+
+            <label>Password</label>
+            <input type="password" name="password" placeholder="Password" required>
+
+            <label>Date of birth</label>
+            <input type="date" name="dob" required>
+
+            <label>Enter your Current date-time</label>
+            <input type="datetime-local" name="datetime" required>
+
+            <label>Confirm time:</label>
+            <input type="time" name="confirm_time" required>
+
+            <label>Favorite Color</label>
+            <input type="color" name="favorite_color" required>
+
+            <label>Upload File</label>
+            <input type="file" name="file" required>
+
+            <label>Contact Number</label>
+            <input type="number" name="contact_number" placeholder="Contact Number" required>
+
+            <label>Search</label>
+            <input type="search" name="search" placeholder="Search Here" required>
+
+            <label>Enter your website URL (if any)</label>
+            <input type="url" name="website" placeholder="URL">
+
+            <label>Gender</label>
+            <input type="radio" name="gender" value="male" required>Male
+            <input type="radio" name="gender" value="female" required>Female
+            <input type="radio" name="gender" value="other" required>Other<br><br>
+
+            <input type="button" class="btn-primary" name="Submit" value="Submit">
+            <input type="reset" class="btn-reset" name="reset" value="Reset"><br><br>
+
+            <label>Terms and conditions</label>
+            <input type="checkbox" name="terms" value="yes" required>I agree to the terms<br>
+
+            <a href="Terms and Conditions.pdf" target="_blank">Click Here to read T&C</a><br>
+
+            <label>Rate your SignUp experience</label>
+            <input type="range" name="experience" required>
+        </form>
+    </fieldset>
+
+</body>
+</html>

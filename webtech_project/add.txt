@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Satellite - ISRO Satellite System</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        body {
+            font-family: 'Bookman Old Style';
+            background-color: white;
+            margin: 20px;
+            color: black;
+        }
+
+        /* Form container styles */
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            border: 2px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="date"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        /* Radio buttons and checkboxes */
+        .radio-group,
+        .checkbox-group {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin-right: 5px;
+        }
+
+        /* Submit and Reset buttons */
+        .btn-group {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 10px 20px;
+            background-color: darkblue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover,
+        input[type="reset"]:hover {
+            background-color: blue;
+        }
+
+        .required {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Add New Satellite</h2>
+
+        <form action="submit_satellite.php" method="POST">
+
+            <!-- Satellite Name -->
+            <div class="form-group">
+                <label for="satellite-name">Satellite Name <span class="required">*</span></label>
+                <input type="text" id="satellite-name" name="satellite_name" placeholder="Enter satellite name" required>
+            </div>
+
+            <!-- Launch Date -->
+            <div class="form-group">
+                <label for="launch-date">Launch Date <span class="required">*</span></label>
+                <input type="date" id="launch-date" name="launch_date" required>
+            </div>
+
+            <!-- Satellite Type (Radio buttons) -->
+            <div class="form-group">
+                <label>Satellite Type <span class="required">*</span></label>
+                <div class="radio-group">
+                    <label><input type="radio" name="satellite_type" value="Communication" required> Communication</label>
+                    <label><input type="radio" name="satellite_type" value="Remote Sensing" required> Remote Sensing</label>
+                    <label><input type="radio" name="satellite_type" value="Navigation" required> Navigation</label>
+                </div>
+            </div>
+
+            <!-- Launch Vehicle (Dropdown) -->
+            <div class="form-group">
+                <label for="launch-vehicle">Launch Vehicle <span class="required">*</span></label>
+                <select id="launch-vehicle" name="launch_vehicle" required>
+                    <option value="">Select a launch vehicle</option>
+                    <option value="PSLV">PSLV</option>
+                    <option value="GSLV">GSLV</option>
+                    <option value="SSLV">SSLV</option>
+                </select>
+            </div>
+
+            <!-- Ground Stations (Checkboxes) -->
+            <div class="form-group">
+                <label>Ground Stations (Select all that apply)</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="ground_stations[]" value="Sriharikota"> Sriharikota</label>
+                    <label><input type="checkbox" name="ground_stations[]" value="Bangalore"> Bangalore</label>
+                    <label><input type="checkbox" name="ground_stations[]" value="Ahmedabad"> Ahmedabad</label>
+                </div>
+            </div>
+
+            <!-- Satellite Description (Text area) -->
+            <div class="form-group">
+                <label for="description">Satellite Description</label>
+                <textarea id="description" name="description" rows="5" placeholder="Enter a brief description of the satellite"></textarea>
+            </div>
+
+            <!-- Submit and Reset buttons -->
+            <div class="btn-group">
+                <input type="submit" value="Add Satellite">
+                <input type="reset" value="Reset">
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Internal CSS -->
+    <style>
+        /* Universal selector to apply box-sizing globally */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* ID selector for the main container */
+        #login-container {
+            width: 300px;
+            padding: 20px;
+            margin: 0 auto;
+            border: 1px solid #4CAF50; /* Border */
+            background-color: #f9f9f9; /* Background color */
+            text-align: center;
+            position: relative; /* Positioning */
+        }
+
+        /* Class selector for input fields */
+        .input-field {
+            width: 100%;
+            padding: 10px; /* Padding */
+            margin: 10px 0; /* Margin */
+            border: 1px solid #ccc;
+            border-radius: 5px; /* Border radius */
+        }
+
+        /* Grouping selectors for submit and reset buttons */
+        input[type="submit"], input[type="reset"] {
+            background-color: #4CAF50; /* Background color */
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px; /* Margin */
+        }
+
+        /* Positioning body content at the center using flexbox */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0; /* Background color */
+        }
+
+        /* Focus state styling for inputs */
+        input[type="text"]:focus, input[type="password"]:focus {
+            border-color: #4CAF50;
+        }
+
+        /* Contextual selector/combinator */
+        p a {
+            color: #4CAF50;
+            text-decoration: none;
+        }
+
+        /* Pseudo-classes */
+        p a:hover {
+            text-decoration: underline;
+        }
+
+        /* Pseudo-element */
+        h2::after {
+            content: " - Please login";
+            font-size: 12px;
+            color: gray;
+        }
+
+        /* Position property example: sticky header */
+        h2 {
+            position: sticky;
+            top: 0;
+            background-color: #fff;
+            padding-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Inline CSS for image width -->
+    <div id="login-container">
+        <img src="login.png" alt="login" style="width: 100px; border-radius: 50%;"> <!-- Inline CSS and Border radius -->
+        <h2>Login</h2>
+        <form action="/submit-login" method="post">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" class="input-field" placeholder="Enter username" required>
+            <br>
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" class="input-field" placeholder="Enter password" required>
+            <br>
+            <input type="submit" value="Login">
+            <input type="reset" value="Reset">
+            <p>New User? <a href="/signup">Sign Up</a></p>
+        </form>
+    </div>
+</body>
+</html>
